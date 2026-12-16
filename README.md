@@ -36,6 +36,19 @@ I am a Computer Science and Engineering student passionate about software develo
 **Cloud Technologies**
 - Amazon Web Services (AWS) – Learning
 
+## Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode,linux,aws" />
+</p>
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AgneeswaranS&show_icons=true&theme=github_dark" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AgneeswaranS&layout=compact&theme=github_dark" height="160" />
+</p>
+
 ## Academic & Personal Projects
 
 **TeachLens – Educational Learning Analytics Platform**
