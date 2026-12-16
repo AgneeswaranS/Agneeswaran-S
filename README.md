@@ -66,3 +66,9 @@ To develop strong engineering skills, contribute to innovative software solution
 ---
 
 **Engineering Mindset | Continuous Learning | Practical Innovation**
+
+## Connect With Me
+
+- **GitHub:** https://github.com/Agneeswara S
+- **LinkedIn:** www.linkedin.com/in/agneeswaran-s-3596b0395
+*Building knowledge through code, innovation, and continuous learning.*
