@@ -36,11 +36,27 @@ I am a Computer Science and Engineering student passionate about software develo
 **Cloud Technologies**
 - Amazon Web Services (AWS) – Learning
 
-## Technologies & Tools
+## Technical Skills & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode,linux,aws" />
-</p>
+### Programming Languages
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=cpp,python,js](https://skillicons.dev/icons?i=cpp,python,js)" /> \</p>
+
+### Web Development
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" /> \</p>
+
+### Development Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
+
+### Operating Systems & Cloud
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,aws](https://skillicons.dev/icons?i=linux,aws)" />
+\</p>
 
 ## GitHub Statistics
 
