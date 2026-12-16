@@ -99,6 +99,6 @@ To develop strong engineering skills, contribute to innovative software solution
 
 ## Connect With Me
 
-- **GitHub:** https://github.com/Agneeswaran_S
+- **GitHub:** https://github.com/AgneeswaranS
 - **LinkedIn:** www.linkedin.com/in/agneeswaran-s-3596b0395
 *Building knowledge through code, innovation, and continuous learning.*
